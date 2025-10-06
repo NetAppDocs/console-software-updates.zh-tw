@@ -1,0 +1,28 @@
+---
+sidebar: sidebar 
+permalink: ONTAP/update-storage-system.html 
+keywords: update ontap storage system 
+summary: 更新您的ONTAP儲存系統以利用新的和增強的功能。 
+---
+= 使用軟體更新啟動ONTAP更新
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+確定ONTAP目標版本、修復並確認所有封鎖程式後，您現在可以啟動ONTAP儲存系統的更新。
+
+.步驟
+. 從控制台左側導覽中，選擇*健康*>*軟體更新*。
++
+顯示需要軟體更新的群集清單。
+
+. 確定儲存系統的ONTAP目標版本。有關識別ONTAP目標版本的信息，請參閱link:../ONTAP/choose-ontap-910-later.html["比較ONTAP版本以了解使用軟體更新的優勢和風險"]。
+. 修復並確認ONTAP阻止程序。有關修復阻止程序的信息，請參閱link:../ONTAP/fix-blockers-warnings.html["在ONTAP升級之前使用軟體更新修復所有阻止程序"]。
+. 閱讀並接受最終用戶許可協議。
++
+等待檢索ONTAP映像。
+
+. 按一下“*安裝更新*”以完成更新程序。
+

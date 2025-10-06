@@ -1,0 +1,11 @@
+= ONTAP更新
+:allow-uri-read: 
+
+
+
+
+=== ONTAP更新
+
+BlueXP software updates服務透過降低風險並確保客戶能夠充分利用ONTAP功能，為使用者提供無縫的更新體驗。
+
+詳細了解link:https://docs.netapp.com/us-en/bluexp-software-updates/get-started/software-updates.html["BlueXP software updates"] 。

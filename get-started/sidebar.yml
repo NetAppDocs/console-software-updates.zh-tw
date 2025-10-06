@@ -1,0 +1,14 @@
+---
+section: get-started
+title: 開始進行軟體更新
+entries:
+- title: 了解軟體更新
+  url: "/get-started/software-updates.html"
+- title: 先決條件
+  url: "/get-started/prerequisites-ontap-update.html"
+- title: 快速啟動
+  url: "/get-started/quick-start-ontap-update.html"
+- title: 訪問軟體更新
+  url: "/get-started/login-software-updates.html"
+- title: 常見問題解答
+  url: "/get-started/software-updates-faq.html"

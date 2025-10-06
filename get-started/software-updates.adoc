@@ -1,0 +1,72 @@
+---
+sidebar: sidebar 
+permalink: get-started/software-updates.html 
+keywords: ontap 9.10, ontap update, supported systems for ontap update, ontap version, software updates benefits 
+summary: 透過使用軟體更新無縫更新您的ONTAP儲存系統，以利用新的和增強的功能。 
+---
+= 了解軟體更新
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+您可以使用軟體更新來幫助客戶簡化ONTAP更新。這可以幫助您降低成本、加速關鍵工作負載並提高安全性。
+
+軟體更新使評估、規劃和執行過程自動化。智慧升級顧問可以預測哪些版本最適合特定係統，推薦版本來解決問題，提高效率，增強系統安全性，讓客戶確定滿足其需求的最佳選擇。然後，它分發軟體包並自動執行自動化非分散式升級（ANDU），獨立於支援服務。
+
+
+
+== NetApp控制台
+
+可以透過NetApp控制台存取軟體更新。
+
+NetApp控制台提供企業級跨本機和雲端環境的NetApp儲存和資料服務的集中管理。需要控制台才能存取和使用NetApp資料服務。作為管理介面，它使您能夠從一個介面管理許多儲存資源。控制台管理員可以控制企業內所有系統的儲存和服務的存取。
+
+您不需要許可證或訂閱即可開始使用NetApp控制台，並且只有當您需要在雲端部署控制台代理程式以確保與儲存系統或NetApp資料服務的連接時才需要付費。但是，一些可從控制台存取的NetApp資料服務是需要授權或基於訂閱的。
+
+詳細了解 https://docs.netapp.com/us-en/bluexp-setup-admin/concept-overview.html["NetApp控制台"]。
+
+
+
+== 支援的ONTAP系統
+
+只有當您執行的是ONTAP 9.10 或更高版本時，才可以使用軟體更新完成ONTAP更新。
+
+以下資訊提供了不同ONTAP版本的軟體更新流程：
+
+|===
+| *當前ONTAP版本* | *更新流程* 
+
+
+| 9.12 以上 | ONTAP更新的所有步驟都在控制台內進行。 
+
+
+| 9.10 至 9.12 | ONTAP更新的準備工作在軟體更新畫面內進行。您將導覽至系統管理員來執行實際的ONTAP更新。若要在控制台中執行ONTAP更新的所有步驟，您需要link:https://docs.netapp.com/us-en/bluexp-setup-admin/task-install-connector-on-prem.html["設定控制台代理"]。 
+
+
+| 9.8 至 9.10 | ONTAP更新的準備工作在軟體更新畫面內進行。您將導覽至系統管理員來執行實際的ONTAP更新。 
+
+
+| 低於9.7 | 此叢集不支援自動ONTAP更新。您需要手動更新ONTAP 。有關更多信息，請參閱link:https://docs.netapp.com/us-en/ontap/upgrade/index.html["手動更新儲存系統"] 。 
+|===
+
+
+== 使用軟體更新的好處
+
+更新ONTAP儲存系統可以幫助您提高儲存系統的效能、安全性和功能。
+
+更新ONTAP儲存系統的一些好處包括：
+
+* 您可以存取ONTAP提供的最新功能和增強功能，例如新協定、資料服務和雲端整合選項。
+* 您可以修復任何可能影響系統穩定性、可靠性或安全性的錯誤或漏洞。
+* 您可以透過應用最新的補丁和改進來優化系統效能和效率。
+* 您可以確保與其他NetApp產品、第三方應用程式和雲端供應商的相容性和互通性。
+* 您可以受益於NetApp為最新ONTAP OS 版本提供的持續支援和維護。
+
+
+
+
+== 成本
+
+NetApp不會向您收取使用軟體更新的費用。

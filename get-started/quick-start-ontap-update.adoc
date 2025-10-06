@@ -1,0 +1,35 @@
+---
+sidebar: sidebar 
+permalink: get-started/quick-start-ontap-update.html 
+keywords: get started with ontap update, ontap update quick start, get started with bluexp software updates, software update quick start guide, NetApp Console 
+summary: 開始無縫、快速地更新您的ONTAP儲存系統。 
+---
+= 使用軟體更新快速開始更新ONTAP
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+以下是快速開始軟體更新所需步驟的概述。每個步驟中的連結都會將您帶到提供更多詳細資訊的頁面。
+
+.image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-1.png["一"]審查先決條件
+[role="quick-margin-para"]
+link:../get-started/prerequisites-ontap-update.html["確保您的系統符合這些要求"] 。
+
+.image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-2.png["二"]更新您的ONTAP儲存系統
+[role="quick-margin-para"]
+您應該完成更新ONTAP儲存系統的所有任務。
+
+[role="quick-margin-list"]
+* link:../ONTAP/choose-ontap-910-later.html["確定ONTAP目標版本"] 。
+* link:../ONTAP/fix-blockers-warnings.html["修復並確認阻止程序"] 。
+* link:../ONTAP/update-storage-system.html["完成ONTAP儲存系統更新"] 。
+
+
+.image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-3.png["三"]下一步是什麼？
+[role="quick-margin-para"]
+更新ONTAP儲存系統後，您可以執行以下操作。
+
+[role="quick-margin-para"]
+link:../ONTAP/validate-storage-system-update.html["驗證ONTAP儲存系統更新的狀態"] 。

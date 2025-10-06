@@ -1,0 +1,9 @@
+= 需要BlueXP訪問角色
+:allow-uri-read: 
+
+
+
+
+=== 需要BlueXP訪問角色
+
+現在，您需要以下存取角色之一來安裝軟體更新：*組織管理員*、*資料夾或專案管理員*、*儲存管理員*、*儲存檢視器*或*儲存健康專家*。具有儲存檢視器角色的使用者俱有與軟體更新相關的各種權限，但不能安裝軟體更新。link:https://docs.netapp.com/us-en/bluexp-setup-admin/reference-iam-predefined-roles.html["了解BlueXP訪問角色。"^]

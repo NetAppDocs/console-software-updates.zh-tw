@@ -1,0 +1,38 @@
+---
+indexpage:
+  title: 軟體更新文件
+  keywords: software updates, update ONTAP, upgrade ONTAP, ONTAP version, ONTAP 9.8
+  lead: 軟體更新使客戶能夠簡化ONTAP更新。它使評估、規劃和執行過程自動化。
+  tiles:
+  - title: 開始
+    links:
+    - title: 了解軟體更新
+      url: "/get-started/software-updates.html"
+    - title: 軟體更新中的新功能
+      url: "/release-notes/whats-new.html"
+    - title: 快速啟動
+      url: "/get-started/quick-start-ontap-update.html"
+    - title: 先決條件
+      url: "/get-started/prerequisites-ontap-update.html"
+    - title: 登入軟體更新
+      url: "/get-started/login-software-updates.html"
+    - title: 常問問題
+      url: "/get-started/software-updates-faq.html"
+  - title: 使用軟體更新
+    links:
+    - title: 選擇ONTAP目標版本 9.10 或更高版本
+      url: "/ONTAP/choose-ontap-910-later.html"
+    - title: 修復並確認ONTAP阻止程序
+      url: "/ONTAP/fix-blockers-warnings.html"
+    - title: 完成ONTAP儲存系統更新
+      url: "/ONTAP/update-storage-system.html"
+    - title: 驗證ONTAP儲存系統更新的狀態
+      url: "/ONTAP/validate-storage-system-update.html"
+  - title: 部落格和社區
+    links:
+    - title: NetApp控制台
+      url: https://www.netapp.com/console
+    - title: NetApp資料服務
+      url: https://www.netapp.com/data-services/
+    - title: NetApp社群
+      url: https://community.netapp.com/

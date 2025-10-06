@@ -1,0 +1,26 @@
+---
+sidebar: sidebar 
+permalink: get-started/prerequisites-ontap-update.html 
+keywords: prerequisites for ontap update, ontap update requirements, ontap update versions, prepare for ontap update 
+summary: 在繼續進行ONTAP更新之前，請查看先決條件和要求。 
+---
+= 準備使用軟體更新來更新ONTAP
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+在繼續進行ONTAP更新之前，您應該查看先決條件和要求。您可以使用軟體更新來驗證系統、登入、網路存取和 Web 瀏覽器的準備。
+
+.所需的NetApp控制台角色：
+組織管理員、資料夾或專案管理員、儲存管理員、儲存檢視器或系統健康專家。link:https://docs.netapp.com/us-en/bluexp-setup-admin/reference-iam-predefined-roles.html["了解控制台存取角色。"^]
+
+要使用軟體更新，您應該確保您的系統符合所有要求。
+
+* 在控制台中設定了一個系統。
+* 執行軟體更新時，所需群集的管理員憑證可用。
+* 叢集中的所有節點都在發送AutoSupport資料。
+* 所有節點都應在ONTAP 9.10 或更高版本上運行。
+* 節點不應處於MetroCluster配置中。
+

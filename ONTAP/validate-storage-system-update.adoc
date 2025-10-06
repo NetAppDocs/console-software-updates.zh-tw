@@ -1,0 +1,22 @@
+---
+sidebar: sidebar 
+permalink: ONTAP/validate-storage-system-update.html 
+keywords: validate status of ontap update, track status of ontap update 
+summary: 驗證ONTAP更新的狀態以決定應執行的後續步驟。 
+---
+= 驗證ONTAP儲存系統更新的狀態
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+您可以使用軟體更新來驗證ONTAP更新的狀態。
+
+.步驟
+. 從控制台左側導覽中，選擇*健康*>*軟體更新*。
+. 按一下「*歷史記錄*」標籤以查看ONTAP更新的狀態。
+
+
+
+NOTE: 叢集需要 2 到 3 個小時才能反映在歷史記錄標籤中。

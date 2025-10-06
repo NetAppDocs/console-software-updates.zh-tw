@@ -1,0 +1,66 @@
+---
+sidebar: sidebar 
+permalink: release-notes/whats-new.html 
+keywords: 'software updates, ontap update, what"s new, enhancements' 
+summary: 了解軟體更新中引入的新功能和增強功能。 
+---
+= 軟體更新中的新功能
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+了解軟體更新中的新內容。
+
+
+
+== 2025年10月6日
+
+
+
+=== BlueXP software updates現在是軟體更新
+
+BlueXP software updates已重新命名為軟體更新。
+
+您可以透過選擇「NetApp控制台」左側導覽列中的「*健康*」>「*軟體更新*」來存取它。
+
+
+
+=== BlueXP現在是NetApp控制台
+
+NetApp控制台建立在增強和重組的BlueXP基礎之上，可在企業級內部和雲端環境中集中管理NetApp儲存和NetApp資料服務，提供即時洞察、更快的工作流程和簡化的管理，並且高度安全且合規。
+
+有關更改的詳細信息，請參閱 https://docs.netapp.com/us-en/bluexp-relnotes/index.html["NetApp控制台發行說明"]。
+
+
+
+== 2025年5月12日
+
+
+
+=== 需要BlueXP訪問角色
+
+現在，您需要以下存取角色之一來安裝軟體更新：*組織管理員*、*資料夾或專案管理員*、*儲存管理員*、*儲存檢視器*或*儲存健康專家*。具有儲存檢視器角色的使用者俱有與軟體更新相關的各種權限，但不能安裝軟體更新。link:https://docs.netapp.com/us-en/bluexp-setup-admin/reference-iam-predefined-roles.html["了解BlueXP訪問角色。"^]
+
+
+
+== 2025年4月2日
+
+
+
+=== 降低風險
+
+在BlueXP software updates的摘要部分，您現在可以查看作業系統更新可以緩解的風險總數。這使得用戶能夠評估其安裝基礎的安全性和穩定性改進。
+
+
+
+== 2024年8月7日
+
+
+
+=== ONTAP更新
+
+BlueXP software updates服務透過降低風險並確保客戶能夠充分利用ONTAP功能，為使用者提供無縫的更新體驗。
+
+詳細了解link:https://docs.netapp.com/us-en/bluexp-software-updates/get-started/software-updates.html["BlueXP software updates"] 。

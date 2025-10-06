@@ -1,0 +1,12 @@
+---
+section: ontap
+title: 使用軟體更新
+entries:
+- title: 比較ONTAP版本以了解更新的優勢和風險
+  url: "/ONTAP/choose-ontap-910-later.html"
+- title: 修復ONTAP阻止程序並確認警告
+  url: "/ONTAP/fix-blockers-warnings.html"
+- title: 啟動ONTAP儲存系統更新
+  url: "/ONTAP/update-storage-system.html"
+- title: 驗證ONTAP儲存系統更新的狀態
+  url: "/ONTAP/validate-storage-system-update.html"
