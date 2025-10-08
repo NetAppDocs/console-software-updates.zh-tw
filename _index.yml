@@ -31,7 +31,7 @@ indexpage:
   - title: 部落格和社區
     links:
     - title: NetApp控制台
-      url: https://www.netapp.com/console
+      url: https://www.netapp.com/console/
     - title: NetApp資料服務
       url: https://www.netapp.com/data-services/
     - title: NetApp社群
