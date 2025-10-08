@@ -13,7 +13,7 @@ summary: 在繼續進行ONTAP更新之前，請查看先決條件和要求。
 [role="lead"]
 在繼續進行ONTAP更新之前，您應該查看先決條件和要求。您可以使用軟體更新來驗證系統、登入、網路存取和 Web 瀏覽器的準備。
 
-.所需的NetApp控制台角色：
+.所需的NetApp Console角色：
 組織管理員、資料夾或專案管理員、儲存管理員、儲存檢視器或系統健康專家。link:https://docs.netapp.com/us-en/bluexp-setup-admin/reference-iam-predefined-roles.html["了解控制台存取角色。"^]
 
 要使用軟體更新，您應該確保您的系統符合所有要求。

@@ -11,7 +11,7 @@ summary: 登入並存取軟體更新。
 
 
 [role="lead"]
-若要存取軟體更新，您必須登入NetApp控制台。
+若要存取軟體更新，您必須登入NetApp Console。
 
 使用您的NetApp支援網站憑證登入或使用您的電子郵件和密碼註冊。link:https://docs.netapp.com/us-en/bluexp-setup-admin/task-logging-in.html["了解有關登入的更多信息"^] 。
 

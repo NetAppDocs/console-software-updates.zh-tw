@@ -15,7 +15,7 @@ summary: 查看有關軟體更新的常見問題的解答。
 
 *軟體更新 URL 是什麼？ *
 
-對於 URL，在瀏覽器中輸入： https://console.netapp.com/["https://console.netapp.com/"^]存取NetApp控制台。
+對於 URL，在瀏覽器中輸入： https://console.netapp.com/["https://console.netapp.com/"^]存取NetApp Console。
 
 *您需要許可證才能使用軟體更新嗎？ *
 
