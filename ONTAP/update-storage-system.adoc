@@ -16,10 +16,16 @@ summary: 更新您的ONTAP儲存系統以利用新的和增強的功能。
 .步驟
 . 從控制台左側導覽中，選擇*健康*>*軟體更新*。
 +
-顯示需要軟體更新的群集清單。
+顯示需要軟體更新的叢集清單。
 
-. 確定儲存系統的ONTAP目標版本。有關識別ONTAP目標版本的信息，請參閱link:../ONTAP/choose-ontap-910-later.html["比較ONTAP版本以了解使用軟體更新的優勢和風險"]。
-. 修復並確認ONTAP阻止程序。有關修復阻止程序的信息，請參閱link:../ONTAP/fix-blockers-warnings.html["在ONTAP升級之前使用軟體更新修復所有阻止程序"]。
+. 確定儲存系統的 ONTAP 目標版本。
++
+有關識別 ONTAP 目標版本的資訊，請參閱 link:../ONTAP/choose-ontap-910-later.html["比較ONTAP版本以了解使用軟體更新的優勢和風險"]。
+
+. 修復並確認 ONTAP 阻塞問題。
++
+有關修復阻塞程序的資訊，請參閱 link:../ONTAP/fix-blockers-warnings.html["在ONTAP升級之前使用軟體更新修復所有阻止程序"]。
+
 . 閱讀並接受最終用戶許可協議。
 +
 等待檢索ONTAP映像。

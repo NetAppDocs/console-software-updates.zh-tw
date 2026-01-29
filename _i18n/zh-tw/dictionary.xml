@@ -4,7 +4,6 @@
   <block id="b75c1aac9aa77f2c871639ef1dfb023d" category="doc">比較ONTAP版本以了解使用軟體更新的優勢和風險</block>
   <block id="49d68f82813e1841cdc24205608d8fe2" category="paragraph">在更新儲存系統的ONTAP版本之前，比較並了解與ONTAP目標版本相關的優勢和風險非常重要。</block>
   <block id="0634e55ef28524df4ddd4c1ddfd72bdd" category="paragraph">您可以選擇目標版本並將其與當前版本進行比較，以了解在ONTAP上更新到特定版本的好處。您還可以看到將要解決的風險以及更新到特定版本的ONTAP時將出現的新風險（如果有）。</block>
-  <block id="74083ab8069d07080edb25320474b13b" category="admonition">僅當您執行ONTAP 9.10 或更高版本時才可以使用此功能。</block>
   <block id="f3a29486bed19a90f2da6d007818b427" category="list-title">步驟</block>
   <block id="2c8105f21aa500d6eefa19e4072f9f91" category="list-text">從控制台左側導覽中，選擇*健康*&gt;*軟體更新*。</block>
   <block id="a3357e3f3f28af2c155b25638df91fdb" category="paragraph">顯示需要軟體更新的群集清單。您可以更新到建議的目標版本，也可以選擇其他版本。</block>
@@ -38,8 +37,6 @@
   <block id="0fd40a88a795a27afa35dc3e7dbce97c" category="summary">更新您的ONTAP儲存系統以利用新的和增強的功能。</block>
   <block id="b999d3e2ca0d95fc761f8994426c1b75" category="doc">使用軟體更新啟動ONTAP更新</block>
   <block id="0ae470cfcd6da9622bf1c34549a18b77" category="paragraph">確定ONTAP目標版本、修復並確認所有封鎖程式後，您現在可以啟動ONTAP儲存系統的更新。</block>
-  <block id="a710a4a4b33a19ce9678b290e8622101" category="paragraph">顯示需要軟體更新的群集清單。</block>
-  <block id="71131c9e35974213e2b0a3cbac2fbddc" category="list-text">修復並確認ONTAP阻止程序。有關修復阻止程序的信息，請參閱<block ref="a0c773d092c5c735a87bc32f8b10113b" category="inline-link-macro-rx"></block>。</block>
   <block id="84159d0a25239d2d4573172d023c46e7" category="list-text">閱讀並接受最終用戶許可協議。</block>
   <block id="7e6935bb4ba08bd2b040fec7140cefe8" category="paragraph">等待檢索ONTAP映像。</block>
   <block id="b707a048aebf6a3d5685827572cc3de1" category="list-text">按一下“*安裝更新*”以完成更新程序。</block>
@@ -84,7 +81,6 @@
   <block id="23753a7836eeb4045452e66e687dbad6" category="list-text">在控制台中設定了一個系統。</block>
   <block id="0a97d1300ce9361165541c64b6bd10b7" category="list-text">執行軟體更新時，所需群集的管理員憑證可用。</block>
   <block id="b34cd7f587984e9b254885f6d8640801" category="list-text">叢集中的所有節點都在發送AutoSupport資料。</block>
-  <block id="27eb16a8f5038a8a66d0aec86d022bbd" category="list-text">所有節點都應在ONTAP 9.10 或更高版本上運行。</block>
   <block id="8cb2d0d931dcf081c2e6cdb9235d0efa" category="list-text">節點不應處於MetroCluster配置中。</block>
   <block id="2dc7ae12158353c62d51898b1414574d" category="summary">開始無縫、快速地更新您的ONTAP儲存系統。</block>
   <block id="798a6e52e04dbe32b660de894b56e6ec" category="doc">使用軟體更新快速開始更新ONTAP</block>
@@ -132,20 +128,13 @@
   <block id="0a0979a6d279475a420ea5c279943daa" category="paragraph">NetApp Console提供企業級跨本機和雲端環境的NetApp儲存和資料服務的集中管理。需要控制台才能存取和使用NetApp資料服務。作為管理介面，它使您能夠從一個介面管理許多儲存資源。控制台管理員可以控制企業內所有系統的儲存和服務的存取。</block>
   <block id="7118a6b22768dabe4720d84710ea1e43" category="paragraph">您不需要許可證或訂閱即可開始使用NetApp Console，並且只有當您需要在雲端部署控制台代理程式以確保與儲存系統或NetApp資料服務的連線時才需要付費。但是，一些可從控制台存取的NetApp資料服務是需要授權或基於訂閱的。</block>
   <block id="4d0bb76e32bfe205406b10f5dfa9d47b" category="paragraph">詳細了解<block ref="e6368f2dd82be1e975475a1098863578" category="inline-link-rx"></block>。</block>
-  <block id="9f457dd05c49b0680cc820751e5f05e0" category="paragraph">只有當您執行的是ONTAP 9.10 或更高版本時，才可以使用軟體更新完成ONTAP更新。</block>
   <block id="41925df988245764ca51e3f019b7e67f" category="paragraph">以下資訊提供了不同ONTAP版本的軟體更新流程：</block>
   <block id="41ca04e9eb8e8b4b1e9ab896420680d1" category="cell">*當前ONTAP版本*</block>
   <block id="f50b087d08c30ad58b6a4e58fec94218" category="cell">*更新流程*</block>
-  <block id="ec3d19b838303db83f08c34ee1acef64" category="cell">9.12 以上</block>
   <block id="cf11ab55bd87e367e0fffc998a9fac43" category="cell">ONTAP更新的所有步驟都在控制台內進行。</block>
-  <block id="4911e961085841443a38c7723e51db5f" category="cell">9.10 至 9.12</block>
   <block id="fe385f63e4159e3390e41f9eeda9cf35" category="inline-link-macro">設定控制台代理</block>
   <block id="457e44cfd5d2481a65965d165183a3bc" category="cell">ONTAP更新的準備工作在軟體更新畫面內進行。您將導覽至系統管理員來執行實際的ONTAP更新。若要在控制台中執行ONTAP更新的所有步驟，您需要<block ref="bce7df831b83d66967fef86874454a8e" category="inline-link-macro-rx"></block>。</block>
-  <block id="1155c13f250f6538852b47b97dbe4f25" category="cell">9.8 至 9.10</block>
   <block id="8a4c9ac4196c389266a1503d3c95d6e7" category="cell">ONTAP更新的準備工作在軟體更新畫面內進行。您將導覽至系統管理員來執行實際的ONTAP更新。</block>
-  <block id="60b64e93a40027428832c857c7a71b2d" category="cell">低於9.7</block>
-  <block id="33aad00fefff1fbc590e315d690c00a8" category="inline-link-macro">手動更新儲存系統</block>
-  <block id="a829c0850bfb0d68ecc9eb68603b5023" category="cell">此叢集不支援自動ONTAP更新。您需要手動更新ONTAP 。有關更多信息，請參閱<block ref="a1f8498c9b7905b725c4102bd3d5d83c" category="inline-link-macro-rx"></block> 。</block>
   <block id="d2defbf3afd50085b59a5d594bae7c67" category="section-title">使用軟體更新的好處</block>
   <block id="f0daf4a0e66ba6802960eda6390d1d61" category="paragraph">更新ONTAP儲存系統可以幫助您提高儲存系統的效能、安全性和功能。</block>
   <block id="b99345e3abc797269f14f7b47fa81ccf" category="paragraph">更新ONTAP儲存系統的一些好處包括：</block>
@@ -246,9 +235,7 @@
   <block id="e9b1f53d6cabb3394833a4e102eb6a69" category="section-title">NetApp全新產品</block>
   <block id="c20c107d0d4eef6351660f3590324232" category="paragraph">如果您是NetApp新使用者且沒有 NSS 帳戶，請依照下列步驟操作。</block>
   <block id="b50f0a46135bcb7083b1f2f82032fc26" category="inline-image-macro">幫助選單的螢幕截圖，其中支援是第一個選項</block>
-  <block id="e8d4092baef6680c6a35d5228ae31de2" category="paragraph"><block ref="e8d4092baef6680c6a35d5228ae31de2" category="inline-image-macro-rx" type="image"></block></block>
   <block id="2974170a8b1b5b4a2ac69aacd4c1c9c3" category="list-text">從支援註冊頁面找到您的帳戶 ID 序號。</block>
-  <block id="379f9cd57d97013f3f7fdd24f692a0b1" category="paragraph"><block ref="379f9cd57d97013f3f7fdd24f692a0b1" category="inline-image-macro-rx" type="image"></block></block>
   <block id="dd50e314c18933734174c1156dd9237f" category="inline-link">NetApp 的支援註冊網站</block>
   <block id="78f94e749b89d69dcbf3baff21ccb958" category="list-text">導航至<block ref="e1c4be66250fd76d5c52bfe2cb7daee2" category="inline-link-rx"></block>並選擇*我不是註冊的NetApp客戶*。</block>
   <block id="d4f633ef130727b2776fa7f45024ca7d" category="list-text">填寫必填欄位（帶有紅色星號的欄位）。</block>
@@ -276,8 +263,6 @@
   <block id="a04a3a5322782e8c18d0d64be7e1ccbc" category="paragraph">如果您已有客戶級 NSS 帳戶並嘗試新增合作夥伴級帳戶，情況也是如此。</block>
   <block id="1afe8a81cfddc9fa9559e272bb6b9496" category="list-text">成功登入後， NetApp將儲存 NSS 使用者名稱。</block>
   <block id="1dcb63fd55c4d22e87cb32275b8cc808" category="inline-image-macro">三個水平點的圖標</block>
-  <block id="0dfcbbbe02d3e96f8ad78782e8772587" category="paragraph">這是系統產生的映射到您的電子郵件的 ID。在*NSS 管理*頁面上，您可以顯示來自<block ref="5151db0ded96d46f40ae09b5e5b167a1" category="inline-image-macro-rx" type="image"></block>菜單。</block>
-  <block id="fc79de85a483938f72fbcb9822ec0ae3" category="list-text">如果您需要刷新登入憑證令牌，還有一個*更新憑證*選項<block ref="5151db0ded96d46f40ae09b5e5b167a1" category="inline-image-macro-rx" type="image"></block>菜單。</block>
   <block id="b14d512a3c64fb5df16f6721b0603c63" category="paragraph">使用此選項會提示您再次登入。請注意，這些帳戶的令牌將在 90 天後過期。我們將發布通知來提醒您此事。</block>
   <block id="d864f7e5886b05326127f590ca729cf4" category="sidebar">軟體更新使客戶能夠簡化ONTAP更新。它使評估、規劃和執行過程自動化。</block>
   <block id="ba0ca2267e76f528aae11a6b57ac57a0" category="sidebar">軟體更新文件</block>
@@ -288,7 +273,6 @@
   <block id="ddebeb4ac7a6b4f71908c388f89cb0e4" category="sidebar">登入軟體更新</block>
   <block id="1fe917b01f9a3f87fa2d7d3b7643fac1" category="sidebar">常問問題</block>
   <block id="2a06b57f91392744dbf6f7eda93239cb" category="sidebar">使用軟體更新</block>
-  <block id="3e01b70f098c97a8e8c6a729636b23d4" category="sidebar">選擇ONTAP目標版本 9.10 或更高版本</block>
   <block id="7f0db81aba09a1ad44cbe411b40d1b00" category="sidebar">修復並確認ONTAP阻止程序</block>
   <block id="ef54c6082f1b8fb3ea432a9b7cdce377" category="sidebar">完成ONTAP儲存系統更新</block>
   <block id="813011e2103649bb71f124adedcc10ea" category="sidebar">部落格和社區</block>
@@ -350,4 +334,21 @@
   <block id="daf104544b5203a46e1580e1b8583f1f" category="paragraph">將 NSS 憑證與您的NetApp Console帳戶關聯與將 NSS 帳戶與控制台使用者登入相關聯。</block>
   <block id="5bc1315a63455544e7a917a7cc968939" category="paragraph">這些 NSS 憑證與您的特定控制台帳戶 ID 相關聯。屬於控制台組織的使用者可以從*支援 &gt; NSS 管理*存取這些憑證。</block>
   <block id="7687b0a57d5cb728d9fb892dfc814715" category="paragraph">這些操作使控制台能夠使用您的 NSS 帳戶進行許可證下載、軟體升級驗證和未來支援註冊等操作。</block>
+  <block id="043581d1236b7af801106bd8e6625593" category="admonition">只有在執行 ONTAP 9.10.1 或更高版本時才能使用此功能。</block>
+  <block id="ece84330c58c78fbf01a4972ddd0296e" category="paragraph">顯示需要軟體更新的叢集清單。</block>
+  <block id="324079baf078478689b1fffe292a58fa" category="list-text">確定儲存系統的 ONTAP 目標版本。</block>
+  <block id="331ed5269367979dfabf03aff2ac4216" category="paragraph">有關識別 ONTAP 目標版本的資訊，請參閱 <block ref="811a6bc111a68a7468006fcebcb17b1a" category="inline-link-macro-rx"></block>。</block>
+  <block id="d246ea0c2a3ee278bb9416ecc41e65d0" category="list-text">修復並確認 ONTAP 阻塞問題。</block>
+  <block id="edd344dfd779af2092f17f0f61d408c3" category="paragraph">有關修復阻塞程序的資訊，請參閱 <block ref="a0c773d092c5c735a87bc32f8b10113b" category="inline-link-macro-rx"></block>。</block>
+  <block id="ac1e940e4bc725e8939da550c7be6f8b" category="list-text">所有節點都應在 ONTAP 9.10.1 或更新版本上執行。</block>
+  <block id="f56500d1f623ea9da301131f3ec22239" category="paragraph">只有在執行 ONTAP 9.10.1 或更高版本時，才能使用軟體更新完成 ONTAP 更新。</block>
+  <block id="22f284bcf4504118b4d7e9ed2bce2c2e" category="cell">9.12.1 及更高版本</block>
+  <block id="b8e707d2be1c734648eb91b029352369" category="cell">9.10.1 至 9.12.1</block>
+  <block id="0340357851e74773ea730e6a4dc54787" category="cell">9.8 至 9.10.1</block>
+  <block id="6a154dcd02d5adba24e85f9985e9ef42" category="admonition">Cloud Volumes ONTAP 不支援軟體更新。</block>
+  <block id="38fc1b337c0ea26463916fc2913205c1" category="paragraph"><block ref="38fc1b337c0ea26463916fc2913205c1" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="7019a39846e9a2c7f7a80eaba91e4a41" category="paragraph"><block ref="7019a39846e9a2c7f7a80eaba91e4a41" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="1d593c3f7480ada9580d93cd753c3f93" category="paragraph">這是系統產生的與您的電子郵件地址對應的 ID。您可以在 *NSS Management* 頁面的 <block ref="5444f6f0c3983523c8933a1864b2b390" category="inline-image-macro-rx" type="image"></block> 選單中找到您的電子郵件地址。</block>
+  <block id="872eaae7deb6035c20f9bfe6deefd03d" category="list-text">如果您需要刷新登入憑證令牌，<block ref="5444f6f0c3983523c8933a1864b2b390" category="inline-image-macro-rx" type="image"></block> 選單中還有一個「更新憑證」選項。</block>
+  <block id="2b42ed8b95c44a18fed6f16125eff46e" category="sidebar">選擇 ONTAP 目標版本 9.10.1 或更高版本</block>
 </blocks>

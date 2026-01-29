@@ -1,7 +1,7 @@
 ---
 sidebar: sidebar 
 permalink: get-started/software-updates.html 
-keywords: ontap 9.10, ontap update, supported systems for ontap update, ontap version, software updates benefits 
+keywords: ontap 9.10.1, ontap update, supported systems for ontap update, ontap version, software updates benefits 
 summary: 透過使用軟體更新無縫更新您的ONTAP儲存系統，以利用新的和增強的功能。 
 ---
 = 了解軟體更新
@@ -31,7 +31,7 @@ NetApp Console提供企業級跨本機和雲端環境的NetApp儲存和資料服
 
 == 支援的ONTAP系統
 
-只有當您執行的是ONTAP 9.10 或更高版本時，才可以使用軟體更新完成ONTAP更新。
+只有在執行 ONTAP 9.10.1 或更高版本時，才能使用軟體更新完成 ONTAP 更新。
 
 以下資訊提供了不同ONTAP版本的軟體更新流程：
 
@@ -39,17 +39,17 @@ NetApp Console提供企業級跨本機和雲端環境的NetApp儲存和資料服
 | *當前ONTAP版本* | *更新流程* 
 
 
-| 9.12 以上 | ONTAP更新的所有步驟都在控制台內進行。 
+| 9.12.1 及更高版本 | ONTAP更新的所有步驟都在控制台內進行。 
 
 
-| 9.10 至 9.12 | ONTAP更新的準備工作在軟體更新畫面內進行。您將導覽至系統管理員來執行實際的ONTAP更新。若要在控制台中執行ONTAP更新的所有步驟，您需要link:https://docs.netapp.com/us-en/bluexp-setup-admin/task-install-connector-on-prem.html["設定控制台代理"]。 
+| 9.10.1 至 9.12.1 | ONTAP更新的準備工作在軟體更新畫面內進行。您將導覽至系統管理員來執行實際的ONTAP更新。若要在控制台中執行ONTAP更新的所有步驟，您需要link:https://docs.netapp.com/us-en/bluexp-setup-admin/task-install-connector-on-prem.html["設定控制台代理"]。 
 
 
-| 9.8 至 9.10 | ONTAP更新的準備工作在軟體更新畫面內進行。您將導覽至系統管理員來執行實際的ONTAP更新。 
-
-
-| 低於9.7 | 此叢集不支援自動ONTAP更新。您需要手動更新ONTAP 。有關更多信息，請參閱link:https://docs.netapp.com/us-en/ontap/upgrade/index.html["手動更新儲存系統"] 。 
+| 9.8 至 9.10.1 | ONTAP更新的準備工作在軟體更新畫面內進行。您將導覽至系統管理員來執行實際的ONTAP更新。 
 |===
+
+NOTE: Cloud Volumes ONTAP 不支援軟體更新。
+
 
 
 == 使用軟體更新的好處

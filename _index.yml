@@ -20,7 +20,7 @@ indexpage:
       url: "/get-started/software-updates-faq.html"
   - title: 使用軟體更新
     links:
-    - title: 選擇ONTAP目標版本 9.10 或更高版本
+    - title: 選擇 ONTAP 目標版本 9.10.1 或更高版本
       url: "/ONTAP/choose-ontap-910-later.html"
     - title: 修復並確認ONTAP阻止程序
       url: "/ONTAP/fix-blockers-warnings.html"
