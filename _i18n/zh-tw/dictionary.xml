@@ -144,7 +144,6 @@
   <block id="b7a37e1c1d64d306cdbebfe5093202c7" category="list-text">您可以確保與其他NetApp產品、第三方應用程式和雲端供應商的相容性和互通性。</block>
   <block id="2bba882789946cd1d1a2e47e7d673985" category="list-text">您可以受益於NetApp為最新ONTAP OS 版本提供的持續支援和維護。</block>
   <block id="20b4f77bd00b4f63a49ec8e08f3bf6a6" category="section-title">成本</block>
-  <block id="b1b0440f75a979fe2d1ec9d044846fd7" category="paragraph">NetApp不會向您收取使用軟體更新的費用。</block>
   <block id="30d965eef5ba25c6b9998ae38270b43e" category="doc">法律聲明</block>
   <block id="e9c44bbfd795a5d63d74c6a77afee70d" category="paragraph">法律聲明提供對版權聲明、商標、專利等的存取。</block>
   <block id="6016a2b341113bf496b719905398ecd2" category="section-title">版權</block>
@@ -351,4 +350,5 @@
   <block id="1d593c3f7480ada9580d93cd753c3f93" category="paragraph">這是系統產生的與您的電子郵件地址對應的 ID。您可以在 *NSS Management* 頁面的 <block ref="5444f6f0c3983523c8933a1864b2b390" category="inline-image-macro-rx" type="image"></block> 選單中找到您的電子郵件地址。</block>
   <block id="872eaae7deb6035c20f9bfe6deefd03d" category="list-text">如果您需要刷新登入憑證令牌，<block ref="5444f6f0c3983523c8933a1864b2b390" category="inline-image-macro-rx" type="image"></block> 選單中還有一個「更新憑證」選項。</block>
   <block id="2b42ed8b95c44a18fed6f16125eff46e" category="sidebar">選擇 ONTAP 目標版本 9.10.1 或更高版本</block>
+  <block id="0ee40da0bf64949806c9488a6af02cd9" category="paragraph">軟體更新可透過有效的支援合約取得。</block>
 </blocks>
