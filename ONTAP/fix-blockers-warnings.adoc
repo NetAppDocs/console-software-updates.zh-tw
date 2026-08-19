@@ -4,7 +4,7 @@ permalink: ONTAP/fix-blockers-warnings.html
 keywords: fix ontap blockers and warnings, ontap update precheck, acknowledge warnings 
 summary: 修復ONTAP阻止程序並確認阻止您完成ONTAP更新的警告。 
 ---
-= 在ONTAP升級之前使用軟體更新修復所有阻止程序
+= 修復軟體更新中的 ONTAP 封鎖程式和警告
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
@@ -20,7 +20,7 @@ summary: 修復ONTAP阻止程序並確認阻止您完成ONTAP更新的警告。
 +
 控制台顯示需要軟體更新的叢集清單。
 
-. 確定儲存系統的ONTAP目標版本。有關識別ONTAP目標版本的信息，請參閱link:../ONTAP/choose-ontap-910-later.html["比較ONTAP版本以了解使用軟體更新的優勢和風險"]。
+. 確定儲存系統的 ONTAP 目標版本。有關識別 ONTAP 目標版本的資訊，請參閱 link:../ONTAP/choose-ontap-910-later.html["比較 ONTAP 版本與軟體更新"]。
 . 確定ONTAP目標版本後，選擇「準備更新」以啟動更新程序。
 +
 顯示阻止程式和警告的清單。

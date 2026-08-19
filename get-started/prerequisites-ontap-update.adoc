@@ -4,7 +4,7 @@ permalink: get-started/prerequisites-ontap-update.html
 keywords: prerequisites for ontap update, ontap update requirements, ontap update versions, prepare for ontap update 
 summary: 在繼續進行ONTAP更新之前，請查看先決條件和要求。 
 ---
-= 準備使用軟體更新來更新ONTAP
+= 軟體更新中更新 ONTAP 的先決條件
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

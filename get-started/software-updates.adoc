@@ -17,6 +17,7 @@ summary: 透過使用軟體更新無縫更新您的ONTAP儲存系統，以利用
 
 
 
+[[netapp-console]]
 == NetApp Console
 
 可以透過NetApp Console存取軟體更新。
@@ -29,6 +30,7 @@ NetApp Console提供企業級跨本機和雲端環境的NetApp儲存和資料服
 
 
 
+[[supported-ontap-systems]]
 == 支援的ONTAP系統
 
 只有在執行 ONTAP 9.10.1 或更高版本時，才能使用軟體更新完成 ONTAP 更新。
@@ -52,6 +54,7 @@ NOTE: Cloud Volumes ONTAP 不支援軟體更新。
 
 
 
+[[benefits-of-using-software-updates]]
 == 使用軟體更新的好處
 
 更新ONTAP儲存系統可以幫助您提高儲存系統的效能、安全性和功能。
@@ -67,6 +70,7 @@ NOTE: Cloud Volumes ONTAP 不支援軟體更新。
 
 
 
+[[cost]]
 == 成本
 
 軟體更新可透過有效的支援合約取得。

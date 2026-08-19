@@ -4,6 +4,7 @@
 
 
 
+[[mitigated-risks]]
 === 降低風險
 
 在BlueXP software updates的摘要部分，您現在可以查看作業系統更新可以緩解的風險總數。這使得用戶能夠評估其安裝基礎的安全性和穩定性改進。

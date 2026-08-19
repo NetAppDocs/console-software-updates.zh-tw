@@ -4,7 +4,7 @@ permalink: get-started/quick-start-ontap-update.html
 keywords: get started with ontap update, ontap update quick start, get started with bluexp software updates, software update quick start guide, NetApp Console 
 summary: 開始無縫、快速地更新您的ONTAP儲存系統。 
 ---
-= 使用軟體更新快速開始更新ONTAP
+= 在軟體更新中更新 ONTAP 的快速入門
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
@@ -32,4 +32,4 @@ link:../get-started/prerequisites-ontap-update.html["確保您的系統符合這
 更新ONTAP儲存系統後，您可以執行以下操作。
 
 [role="quick-margin-para"]
-link:../ONTAP/validate-storage-system-update.html["驗證ONTAP儲存系統更新的狀態"] 。
+link:../ONTAP/validate-storage-system-update.html["在軟體更新中驗證 ONTAP 更新的狀態"]。

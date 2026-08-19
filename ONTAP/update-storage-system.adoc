@@ -4,7 +4,7 @@ permalink: ONTAP/update-storage-system.html
 keywords: update ontap storage system 
 summary: 更新您的ONTAP儲存系統以利用新的和增強的功能。 
 ---
-= 使用軟體更新啟動ONTAP更新
+= 在軟體更新中啟動 ONTAP 更新
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
@@ -20,11 +20,11 @@ summary: 更新您的ONTAP儲存系統以利用新的和增強的功能。
 
 . 確定儲存系統的 ONTAP 目標版本。
 +
-有關識別 ONTAP 目標版本的資訊，請參閱 link:../ONTAP/choose-ontap-910-later.html["比較ONTAP版本以了解使用軟體更新的優勢和風險"]。
+有關識別 ONTAP 目標版本的資訊，請參閱 link:../ONTAP/choose-ontap-910-later.html["比較 ONTAP 版本與軟體更新"]。
 
 . 修復並確認 ONTAP 阻塞問題。
 +
-有關修復阻塞程序的資訊，請參閱 link:../ONTAP/fix-blockers-warnings.html["在ONTAP升級之前使用軟體更新修復所有阻止程序"]。
+有關修復阻塞程序的資訊，請參閱 link:../ONTAP/fix-blockers-warnings.html["使用軟體更新修正 ONTAP 封鎖程式和警告"]。
 
 . 閱讀並接受最終用戶許可協議。
 +

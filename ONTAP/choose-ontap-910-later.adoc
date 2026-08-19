@@ -4,7 +4,7 @@ permalink: ONTAP/choose-ontap-910-later.html
 keywords: choose ontap target version, ontap update recommendations, identify ontap target version, recommended version, benefits and risks or ONTAP version 
 summary: 在升級ONTAP儲存系統之前，請先了解每個ONTAP版本的優點和風險。 
 ---
-= 比較ONTAP版本以了解使用軟體更新的優勢和風險
+= 在軟體更新中比較 ONTAP 版本
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
